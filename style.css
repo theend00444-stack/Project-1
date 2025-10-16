@@ -1468,7 +1468,7 @@ html {
     margin-left: 170px;
     width: 200px;
     height: 40px;
-    padding-bottom : 40px;
+    padding-bottom : 45px;
  
      font-size: 22px;
 }
@@ -1684,4 +1684,5 @@ a{
    height: 350px;
    width: 100%;
    z-index: 1;
+
 }
